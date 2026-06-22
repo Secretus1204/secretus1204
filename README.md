@@ -13,8 +13,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/ryle jade tabay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ryle jade tabay" height="30" width="40" /></a>
-<a href="https://fb.com/ryle jade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ryle jade" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/ryle-tabay-3018751b9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ryle jade tabay" height="30" width="40" /></a>
+<a href="https://www.facebook.com/share/1Ge7NUozKN/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ryle jade" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
